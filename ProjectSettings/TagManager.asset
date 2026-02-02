@@ -7,6 +7,15 @@ TagManager:
   - Rock
   - Box
   - Checkpoint
+  - Chaser
+  - Enemy
+  - Slingshot
+  - Projectile
+  - Vine
+  - Log
+  - Rope
+  - Cave
+  - Rapids
   layers:
   - Default
   - TransparentFX

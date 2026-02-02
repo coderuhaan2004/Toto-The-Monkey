@@ -9,11 +9,35 @@ EditorBuildSettings:
     path: Assets/Scenes/MonkeyMovementScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/RohitAssets/TitleScreen/TitleScreen/MainMenu.unity
+    guid: c6ab948f5f554e049ba3d0f2a50df373
+  - enabled: 1
+    path: Assets/Scenes/IntroScene.unity
+    guid: a47840c71d0292044b00ff4f1111c5ba
+  - enabled: 1
     path: Assets/Scenes/Trap 1.unity
     guid: 94d15fba9d5e9384889864c2f513c6b8
   - enabled: 1
+    path: Assets/Scenes/Catapult.unity
+    guid: 92a15c8b8a24c624f8e2d9f6cdef66b8
+  - enabled: 1
+    path: Assets/RohitAssets/Scenes/ReachCave.unity
+    guid: 5e592b159d5e46e42b5fd08c5487500e
+  - enabled: 1
+    path: Assets/RohitAssets/Scenes/CaveSCENE.unity
+    guid: 0cab6689cabb31344a2a04c38847338d
+  - enabled: 1
+    path: Assets/RohitAssets/Scenes/Boat Collect.unity
+    guid: e15b75f58d493ba4997e82af64652c05
+  - enabled: 1
+    path: Assets/RohitAssets/Scenes/CraftBoat.unity
+    guid: c83cf46fa29db934da49740cbf5cde2a
+  - enabled: 1
     path: Assets/Scenes/BananaMission.unity
     guid: 043dcf09633437f45a8c1824c62a8b7a
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 123a0031011f05541a119eb76bb5a1ea
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

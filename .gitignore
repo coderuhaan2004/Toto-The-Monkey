@@ -98,5 +98,5 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
-/Assets/My Assets/Canyon Height Maps/
-/Assets/My Assets/Canyon Height Maps.meta
+/Assets/My Assets/
+/Assets/RohitAssets/
